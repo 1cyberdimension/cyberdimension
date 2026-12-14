@@ -22,9 +22,6 @@
 <loc>https://cyberdimension.com.br/eventos/</loc>
 </url>
 
-<url>
-<loc>https://cyberdimension.com.br/blog/</loc>
-</url>
 
 <url>
 <loc>https://cyberdimension.com.br/blog/cryptojacking/</loc>
@@ -68,10 +65,5 @@
     <priority>1.0</priority>
 </url>
 
-<url>
-    <loc>https://cyberdimension.com.br/blog/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-</url>
 
 </urlset>
